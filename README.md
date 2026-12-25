@@ -1,6 +1,6 @@
 # Non-inverting Schmitt trigger in eSim
 
-**23EVC31 · Mixed Signal IC Laboratory · Experiment 6**
+**23EVC31 · Mixed Signal IC Laboratory · Experiment 6** · [All 7 eSim projects and results](https://github.com/aadhivlsi-cell/Exp3_ADC/blob/main/eSim-Mixed-Signal-IC-Lab.md)
 
 Positive feedback lets the LM741 switch at different thresholds on rising and falling edges of a 2 kHz sine wave.
 
