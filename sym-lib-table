@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "SchmittLib")(type "KiCad")(uri "${KIPRJMOD}/SchmittLib.kicad_sym")(options "")(descr "Experiment 6 symbols"))
+)

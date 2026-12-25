@@ -1,0 +1,23 @@
+* exp6_schmitt (esim netlist via kicad-cli kicadxml)
+.include lm_741.sub
+r1 vp vout 150k
+r2 vin vp 6.8k
+r3 0 vn 6.8k
+r4 vout 0 100k
+xu1 unconnected__u1_null1_pad1 vn vp vee unconnected__u1_null2_pad5 vout vcc unconnected__u1_nc_pad8 lm_741
+v1 vin 0 sine(0 2 2000 0 0)
+v2 vcc 0 12v
+v3 vee 0 -12v
+.save v(vin) v(vout) i(v1)
+.option method=gear maxord=2 reltol=1e-4 trtol=3
+.tran 10e-06 5e-03 0e-00 10e-06
+.control
+set width=1000
+set numdgt=9
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+.endc
+.end

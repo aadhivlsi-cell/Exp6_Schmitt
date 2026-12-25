@@ -1,0 +1,11 @@
+* Exp6_Schmitt (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+r1 vp vout 150k
+r2 vin vp 6.8k
+r3 0 vn 6.8k
+r4 vout 0 100k
+xu1 unconnected__u1_null1_pad1 vn vp vee unconnected__u1_null2_pad5 vout vcc unconnected__u1_nc_pad8 lm_741
+v1 vin 0 sine
+v2 vcc 0 12V
+v3 vee 0 -12V
+.end
